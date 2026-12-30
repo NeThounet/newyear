@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Espace invités · Réveillon 2027</title>
+<meta name="description" content="Jeudi 31 décembre 2026, dès 19 h. Adresse, stationnement et bulles.">
+<meta name="theme-color" content="#08060a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥂</text></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--noir:#08060a;--or:#d8b46a;--champ:#f6e6c1;--texte:#f3eee6;--doux:#b9ae9d;--titre:'Bodoni Moda',Didot,Georgia,serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--noir);color:var(--texte);font:300 1.075rem/1.6 Outfit,system-ui,sans-serif;text-align:center;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+section{max-width:36rem;margin:auto;padding:4.5rem 1.4rem}
+.accueil{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.1rem;padding-block:2rem;background:radial-gradient(ellipse at 50% 25%,#3a2711 0,transparent 65%)}
+h1,h2,.gros{font-family:var(--titre);font-weight:500;line-height:1.05}
+h1{font-size:clamp(3.4rem,19vw,6.5rem);background:linear-gradient(110deg,#a8803c 20%,var(--champ) 45%,#c89b4e 70%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:reflet 7s ease-in-out infinite alternate}
+h2{font-size:2.3rem;color:var(--champ);margin-bottom:1.2rem}
+@keyframes reflet{to{background-position:100% 0}}
+.verres{width:8.5rem;fill:none;stroke:var(--or);stroke-width:2;stroke-linecap:round}
+.g{animation:tchin 4s ease-in-out infinite;transform-origin:50px 130px}
+.d{animation-name:tchin2;transform-origin:110px 130px}
+@keyframes tchin{0%,60%,100%{transform:none}75%{transform:rotate(5deg)}}
+@keyframes tchin2{0%,60%,100%{transform:none}75%{transform:rotate(-5deg)}}
+.date{font:italic 400 1.6rem var(--titre);color:var(--champ)}
+.accroche{max-width:25rem;color:var(--doux)}
+.btn{display:inline-flex;justify-content:center;align-items:center;min-height:3.25rem;padding:.7rem 1.7rem;border:1px solid var(--or);border-radius:3rem;background:none;color:var(--champ);font:400 1rem Outfit,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn.plein{background:linear-gradient(120deg,#c89b4e,var(--champ));color:#1d1406;font-weight:600}
+.btn:hover{box-shadow:0 0 22px #d8b46a55}.btn:active{transform:scale(.97)}
+:focus-visible{outline:2px solid var(--champ);outline-offset:4px}
+address{font:500 1.75rem/1.3 var(--titre);font-style:normal;margin:1.5rem 0}
+.actions{display:grid;gap:.75rem}
+iframe{width:100%;height:16rem;border:1px solid #d8b46a66;border-radius:1rem;margin-top:1.5rem;background:#16121a}
+.places{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.place{border:1px solid #d8b46a55;border-radius:6rem 6rem 1rem 1rem;padding:2rem 1.2rem 1.5rem;background:linear-gradient(#1c1510,transparent)}
+.place b{display:block;font:500 1.45rem var(--titre);color:var(--champ)}
+.picto{font-size:2.5rem}
+ul{list-style:none}
+li{font:italic 400 1.7rem var(--titre);padding:.75rem 0;border-bottom:1px solid #d8b46a33}
+li small{display:block;font:300 .95rem Outfit,system-ui,sans-serif;color:var(--doux)}
+.fin{padding-bottom:calc(5rem + env(safe-area-inset-bottom))}
+.gros{font-size:2.2rem;color:var(--champ);margin-bottom:2rem}
+.js .voile{opacity:0;transform:translateY(16px);transition:opacity .8s,transform .8s}
+.js .voile.vu{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}canvas{display:none}.js .voile{opacity:1;transform:none}}
+</style>
+<style>
+h1{font-size:2.6rem;animation:none}section{padding:1.5rem 1.2rem}[hidden]{display:none!important}
+input,textarea,select{width:100%;margin:.35rem 0 1rem;padding:.8rem;border:1px solid #d8b46a66;border-radius:.8rem;background:#16121a;color:var(--texte);font:inherit;font-size:1rem}
+label{display:block;text-align:left}nav{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}nav .btn,.petit{min-height:2.75rem;padding:.4rem .9rem;font-size:.9rem}
+[aria-pressed=true]{background:var(--or);color:#1d1406}
+.carte{border:1px solid #d8b46a55;border-radius:1rem;padding:1.1rem;margin-top:1rem;background:#1c1510;overflow-wrap:anywhere}.carte small{display:block;color:var(--doux);margin-top:.5rem}
+.grille{display:grid;gap:.35rem;margin:1rem 0}.case{aspect-ratio:1;min-width:0;padding:.2rem;border:1px solid #d8b46a55;border-radius:.6rem;background:#16121a;color:var(--texte);font:400 clamp(.65rem,3vw,.9rem)/1.2 Outfit,sans-serif;overflow:hidden;overflow-wrap:anywhere}
+.neuf,.victoire{animation:pop .5s}@keyframes pop{50%{transform:scale(1.08)}}
+#msg{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:5;padding:.8rem;border-radius:.8rem;background:var(--champ);color:#1d1406}#msg:empty{display:none}
+</style>
+</head>
+<body>
+<main><section>
+<p><a class="btn petit" href="index.html">Retour à l’invitation</a></p>
+<h1>Espace invités</h1><p id="charge">Chargement…</p>
+<nav id="menu" hidden><button class="btn" data-v="profil">Mon profil</button><button class="btn" data-v="predictions">Prédictions 2027</button><button class="btn" data-v="bingo">Bingo</button></nav>
+</section>
+<section id="profil" hidden>
+<h2 id="titre">Bienvenue dans le cercle des invités</h2><p>Choisis ton pseudo et rejoins l’aventure.</p>
+<form id="fp"><label>Pseudo<input id="pseudo" required minlength="2" maxlength="24"></label><label>Prénom (facultatif)<input id="prenom" maxlength="40"></label><button class="btn plein" id="rejoindre">Rejoindre la soirée</button></form>
+<p><small>Ton identité reste sur ce navigateur. Ouvre toujours le lien au même endroit (Messenger ou Safari/Chrome). Un autre appareil ou une session perdue crée une nouvelle identité.</small></p>
+<button class="btn petit" id="sortir" hidden>Se déconnecter</button>
+</section>
+<section id="predictions" hidden>
+<h2>Prédictions 2027</h2><p>Voyons qui possède réellement un don de voyance…</p>
+<form id="fd"><label>Ma prédiction<textarea id="texte" required minlength="3" maxlength="280" rows="3"></textarea></label>
+<label>Qui est concerné ?<select id="type"><option value="self">Moi-même</option><option value="guest">Un invité de la soirée</option><option value="external">Quelqu’un d’extérieur au groupe</option></select></label>
+<select id="invite" aria-label="Invité concerné" hidden></select><input id="nom" aria-label="Nom ou description" placeholder="Nom ou description" maxlength="60" hidden>
+<label>Publication<select id="anon"><option value="">Signée : mon pseudo apparaît</option><option value="1">Anonyme</option></select></label>
+<button class="btn plein" id="publier">Publier</button> <button class="btn petit" type="button" id="annuler" hidden>Annuler</button></form>
+<nav id="filtres" style="margin-top:1.5rem"><button class="btn" data-f="all" aria-pressed="true">Toutes</button><button class="btn" data-f="me">Me concernant</button><button class="btn" data-f="others">Les autres</button><button class="btn" data-f="mine">Les miennes</button></nav>
+<div id="mur"></div></section>
+<section id="bingo" hidden><h2>Bingo du réveillon</h2><nav id="grilles"></nav><div id="plateau"></div></section>
+</main><div id="msg" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script><script src="invites.js"></script>
+</body></html>

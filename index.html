@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Réveillon 2027 : on trinque à Pessac</title>
+<meta name="description" content="Jeudi 31 décembre 2026, dès 19 h. Adresse, stationnement et bulles.">
+<!-- APERÇU MESSENGER : remplacez VOTRE-SITE (2 lignes ci-dessous) par l’adresse réelle -->
+<meta property="og:url" content="https://VOTRE-SITE.netlify.app/">
+<meta property="og:image" content="https://VOTRE-SITE.netlify.app/apercu.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Réveillon 2027 : on trinque à Pessac 🥂">
+<meta property="og:description" content="Jeudi 31 décembre, dès 19 h. Toutes les infos sont là.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#08060a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥂</text></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--noir:#08060a;--or:#d8b46a;--champ:#f6e6c1;--texte:#f3eee6;--doux:#b9ae9d;--titre:'Bodoni Moda',Didot,Georgia,serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--noir);color:var(--texte);font:300 1.075rem/1.6 Outfit,system-ui,sans-serif;text-align:center;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+section{max-width:36rem;margin:auto;padding:4.5rem 1.4rem}
+.accueil{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.1rem;padding-block:2rem;background:radial-gradient(ellipse at 50% 25%,#3a2711 0,transparent 65%)}
+h1,h2,.gros{font-family:var(--titre);font-weight:500;line-height:1.05}
+h1{font-size:clamp(3.4rem,19vw,6.5rem);background:linear-gradient(110deg,#a8803c 20%,var(--champ) 45%,#c89b4e 70%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:reflet 7s ease-in-out infinite alternate}
+h2{font-size:2.3rem;color:var(--champ);margin-bottom:1.2rem}
+@keyframes reflet{to{background-position:100% 0}}
+.verres{width:8.5rem;fill:none;stroke:var(--or);stroke-width:2;stroke-linecap:round}
+.g{animation:tchin 4s ease-in-out infinite;transform-origin:50px 130px}
+.d{animation-name:tchin2;transform-origin:110px 130px}
+@keyframes tchin{0%,60%,100%{transform:none}75%{transform:rotate(5deg)}}
+@keyframes tchin2{0%,60%,100%{transform:none}75%{transform:rotate(-5deg)}}
+.date{font:italic 400 1.6rem var(--titre);color:var(--champ)}
+.accroche{max-width:25rem;color:var(--doux)}
+.btn{display:inline-flex;justify-content:center;align-items:center;min-height:3.25rem;padding:.7rem 1.7rem;border:1px solid var(--or);border-radius:3rem;background:none;color:var(--champ);font:400 1rem Outfit,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn.plein{background:linear-gradient(120deg,#c89b4e,var(--champ));color:#1d1406;font-weight:600}
+.btn:hover{box-shadow:0 0 22px #d8b46a55}.btn:active{transform:scale(.97)}
+:focus-visible{outline:2px solid var(--champ);outline-offset:4px}
+address{font:500 1.75rem/1.3 var(--titre);font-style:normal;margin:1.5rem 0}
+.actions{display:grid;gap:.75rem}
+iframe{width:100%;height:16rem;border:1px solid #d8b46a66;border-radius:1rem;margin-top:1.5rem;background:#16121a}
+.places{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.place{border:1px solid #d8b46a55;border-radius:6rem 6rem 1rem 1rem;padding:2rem 1.2rem 1.5rem;background:linear-gradient(#1c1510,transparent)}
+.place b{display:block;font:500 1.45rem var(--titre);color:var(--champ)}
+.picto{font-size:2.5rem}
+ul{list-style:none}
+li{font:italic 400 1.7rem var(--titre);padding:.75rem 0;border-bottom:1px solid #d8b46a33}
+li small{display:block;font:300 .95rem Outfit,system-ui,sans-serif;color:var(--doux)}
+.fin{padding-bottom:calc(5rem + env(safe-area-inset-bottom))}
+.gros{font-size:2.2rem;color:var(--champ);margin-bottom:2rem}
+.js .voile{opacity:0;transform:translateY(16px);transition:opacity .8s,transform .8s}
+.js .voile.vu{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}canvas{display:none}.js .voile{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="bulles" aria-hidden="true"></canvas>
+<main>
+<section class="accueil">
+  <svg class="verres" viewBox="0 0 160 140" aria-hidden="true">
+    <g class="g"><path d="M42 20h30l-4 38q-2 16-15 16T40 56zM53 74l-5 50M32 126l32-3M42 38h29"/></g>
+    <g class="g d"><path d="M88 20h30l2 36q0 18-13 18T92 58zM107 74l5 50M96 123l32 3M89 38h29"/></g>
+    <path d="M80 4v9M68 7l4 8M92 7l-4 8"/>
+  </svg>
+  <h1 lang="en">NEW YEAR’S EVE</h1>
+  <p class="date">31.12.2026, dès 19 h</p>
+  <p class="accroche">Encore une soirée où Eva va vomir, Joffrey va parler de LoL, Emma va brûler une clôture et Lucas va casser un mur.</p>
+  <a class="btn plein" href="#lieu">Voir les infos pratiques</a>
+  <a class="btn" href="invites.html">ESPACE INVITÉS</a>
+</section>
+
+<section id="lieu" class="voile">
+  <h2>C’est ici que ça se passe</h2>
+  <p>Première fois ? Lancez l’itinéraire et laissez-vous guider jusqu’au numéro 24.</p>
+  <address id="adresse">24 rue de la Ferme Expérimentale<br>33600 Pessac<br>France</address>
+  <div class="actions">
+    <a class="btn plein" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=24+rue+de+la+Ferme+Exp%C3%A9rimentale%2C+33600+Pessac%2C+France">Ouvrir dans Google Maps</a>
+    <button class="btn" id="copier" type="button">Copier l’adresse</button>
+  </div>
+  <p id="retour" role="status"></p>
+  <iframe title="Carte : 24 rue de la Ferme Expérimentale, Pessac" loading="lazy" src="https://www.google.com/maps?q=24+rue+de+la+Ferme+Exp%C3%A9rimentale,+33600+Pessac&z=15&output=embed"></iframe>
+</section>
+
+<section class="voile">
+  <h2>Et pour se garer ?</h2>
+  <p style="margin-bottom:1.5rem">Détendez-vous, vous avez deux options.</p>
+  <div class="places">
+    <div class="place"><div class="picto" aria-hidden="true">🚗</div><b>Dans l’allée</b><p>Vous pouvez rentrer la voiture directement dans la propriété.</p></div>
+    <div class="place"><div class="picto" aria-hidden="true">🅿️</div><b>Dans la rue</b><p>Elle est relativement tranquille, garez-vous sereinement.</p></div>
+  </div>
+</section>
+
+<section class="voile">
+  <h2>Espace invités</h2>
+  <p style="margin-bottom:1.5rem">Prédictions 2027 et bingo du réveillon.</p>
+  <a class="btn plein" href="invites.html">ESPACE INVITÉS</a>
+</section>
+</main>
+<script>
+document.documentElement.classList.add('js');
+// Apparition des sections au défilement
+const blocs=document.querySelectorAll('.voile');
+if('IntersectionObserver'in window){
+  const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vu');o.unobserve(e.target)}}),{threshold:.08});
+  blocs.forEach(b=>o.observe(b));
+}else blocs.forEach(b=>b.classList.add('vu'));
+
+// Copie de l’adresse (avec secours pour le navigateur intégré de Messenger)
+const adresse='24 rue de la Ferme Expérimentale, 33600 Pessac, France';
+function secours(){
+  const t=document.createElement('textarea');t.value=adresse;t.readOnly=true;t.style.position='fixed';t.style.opacity=0;
+  document.body.appendChild(t);t.select();t.setSelectionRange(0,999);
+  let ok=false;try{ok=document.execCommand('copy')}catch(e){}
+  t.remove();return ok;
+}
+document.getElementById('copier').onclick=async()=>{
+  let ok=false;
+  try{await navigator.clipboard.writeText(adresse);ok=true}catch(e){ok=secours()}
+  document.getElementById('retour').textContent=ok?'Adresse copiée !':'Copie impossible : appuyez longuement sur l’adresse.';
+};
+
+// Bulles dorées qui montent, et confettis sur « Tchin »
+const c=document.getElementById('bulles'),x=c.getContext('2d');
+let L,H;
+const taille=()=>{L=c.width=innerWidth;H=c.height=innerHeight};
+taille();addEventListener('resize',taille);
+const bulles=Array.from({length:28},()=>({x:Math.random(),y:Math.random(),r:Math.random()*1.8+.6,v:Math.random()*.0008+.0003}));
+function dessine(t){
+  x.clearRect(0,0,L,H);
+  for(const b of bulles){
+    b.y-=b.v;if(b.y<0){b.y=1;b.x=Math.random()}
+    x.globalAlpha=.25+.3*Math.abs(Math.sin(t/900+b.x*9));x.fillStyle='#f6e6c1';
+    x.beginPath();x.arc(b.x*L,b.y*H,b.r,0,7);x.fill();
+  }
+  x.globalAlpha=1;
+  requestAnimationFrame(dessine);
+}
+requestAnimationFrame(dessine);
+</script>
+</body>
+</html>
